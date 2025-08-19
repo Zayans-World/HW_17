@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Zayan's Portfolio</title>
+  <style>
+    body{
+        margin: 0;
+        font-family: Arial, sans-serif; 
+        line-height: 1.6; }
+    header{
+      background: #007bff;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1{ 
+        margin: 0;
+        font-size: 3em;
+    }
+    nav { margin-top: 15px; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    .container { width: 90%; max-width: 800px; margin: auto; padding: 20px; }
+    .section { margin: 40px 0; }
+    .section h2{
+         margin-bottom: 15px; 
+         color: #007bff; 
+        }
+
+    .projects {
+        /*This Part I took from internet*/
+         display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+    .card {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      border: 1px solid #ddd;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hi, I'm Zayan Harif</h1>
+    <p>Beginner Web Developer | Learning HTML & CSS</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>I am learning web development and building simple websites using HTML and CSS. This is my first portfolio project!</p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML Basics</li>
+        <li>CSS Basics</li>
+        <li>Responsive Design using Bootsrap (learning)</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Project 1</h3>
+          <p>A simple HTML page about my school.</p>
+        </div>
+        <div class="card">
+          <h3>Project 2</h3>
+          <p>Styling Project 1 with CSS colors and fonts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <!-- I took 'mailto' from internet -->
+      <p>Email: <a href="mailto:zayanharifkp@gmail.com">zayanharifkp@gmail.com</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 Zayan | My First Portfolio</p>
+  </footer>
+</body>
+</html>
